@@ -10,7 +10,7 @@
 Hello and welcome to my GitHub page! 👋
  
 - 😄 I'm **Navindu**, a Software Engineering undergraduate at IIT, Sri Lanka
-- 👨🏻‍💻 Currently a freelance contract **research and backend development** engineer
+- 👨🏻‍💻 Currently a **Research and Backend Development Engineer**
 - 💼 Previously an R&D intern at PickMe
 - ✍️ Mostly writing **Go** and **Java**
 - 🌱 Learning Kubernetes and distributed systems
